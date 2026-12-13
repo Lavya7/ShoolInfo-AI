@@ -1,0 +1,335 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ShoolInfo AI | University Assistant</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+          rel="stylesheet">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <a href="#" class="logo">ShoolInfo <span>AI.</span></a>
+
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#assistants">AI Assistants</a>
+            <a href="#about">About</a>
+            <a href="https://shooliniuniversity.com/" target="_blank">
+                Official Website
+            </a>
+        </div>
+
+        <button class="nav-button" onclick="openChat('campus')">
+            <i class="fa-solid fa-robot"></i> Ask AI
+        </button>
+    </nav>
+
+
+    <!-- HERO SECTION -->
+
+    <section class="hero" id="home">
+
+        <div class="hero-overlay"></div>
+
+        <div class="hero-content">
+
+            <span class="hero-label">
+                <i class="fa-solid fa-wand-magic-sparkles"></i>
+                SMART UNIVERSITY INFORMATION PLATFORM
+            </span>
+
+            <h1>
+                Explore Your University.
+                <span>Ask Anything.</span>
+            </h1>
+
+            <p>
+                Your intelligent university information platform.
+                Explore campus facilities, academic programmes and
+                faculty information through three specialised AI assistants.
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="#assistants" class="primary-button">
+                    Explore AI Assistants
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+                <button class="secondary-button"
+                        onclick="openChat('campus')">
+                    <i class="fa-solid fa-comments"></i>
+                    Start Conversation
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ASSISTANT SECTION -->
+
+    <section class="assistants-section" id="assistants">
+
+        <div class="section-heading">
+            <span>THREE SPECIALISED ASSISTANTS</span>
+            <h2>How Can We Help You?</h2>
+            <p>Select an assistant and start asking questions.</p>
+        </div>
+
+
+        <div class="assistant-grid">
+
+            <!-- CAMPUS BOT -->
+
+            <div class="assistant-card campus-card">
+
+                <div class="assistant-icon">
+                    <i class="fa-solid fa-building-columns"></i>
+                </div>
+
+                <span class="assistant-tag">CAMPUS INFORMATION</span>
+
+                <h3>Campus Assistant</h3>
+
+                <p>
+                    Discover academic blocks, buildings, sports grounds,
+                    cafes, gardens, hostels and campus facilities.
+                </p>
+
+                <div class="example-questions">
+                    <span>Academic Blocks</span>
+                    <span>Sports Grounds</span>
+                    <span>Cafeterias</span>
+                </div>
+
+                <button onclick="openChat('campus')">
+                    Start Campus Chat
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+
+            </div>
+
+
+            <!-- COURSES BOT -->
+
+            <div class="assistant-card courses-card">
+
+                <div class="assistant-icon">
+                    <i class="fa-solid fa-graduation-cap"></i>
+                </div>
+
+                <span class="assistant-tag">ACADEMIC INFORMATION</span>
+
+                <h3>Courses Assistant</h3>
+
+                <p>
+                    Explore courses, programme duration, departments,
+                    course descriptions and eligibility.
+                </p>
+
+                <div class="example-questions">
+                    <span>BCA / MCA</span>
+                    <span>MBA</span>
+                    <span>B.Tech</span>
+                </div>
+
+                <button onclick="openChat('courses')">
+                    Start Courses Chat
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+
+            </div>
+
+
+            <!-- FACULTY BOT -->
+
+            <div class="assistant-card faculty-card">
+
+                <div class="assistant-icon">
+                    <i class="fa-solid fa-user-tie"></i>
+                </div>
+
+                <span class="assistant-tag">FACULTY INFORMATION</span>
+
+                <h3>Faculty Assistant</h3>
+
+                <p>
+                    Explore faculty by department, qualifications,
+                    specialisations, experience and demo contact details.
+                </p>
+
+                <div class="example-questions">
+                    <span>Departments</span>
+                    <span>Teacher Profiles</span>
+                    <span>Contact Details</span>
+                </div>
+
+                <button onclick="openChat('faculty')">
+                    Start Faculty Chat
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ABOUT SECTION -->
+
+    <section class="about-section" id="about">
+
+        <div class="about-content">
+            <span>ABOUT SHOOLINFO AI</span>
+
+            <h2>One Platform. Three Intelligent Assistants.</h2>
+
+            <p>
+                ShoolInfo AI is a university information chatbot prototype
+                designed to provide structured information through
+                specialised rule-based conversational systems.
+            </p>
+
+            <div class="about-points">
+                <p><i class="fa-solid fa-check-circle"></i> Three independent chatbot engines</p>
+                <p><i class="fa-solid fa-check-circle"></i> Department-wise faculty search</p>
+                <p><i class="fa-solid fa-check-circle"></i> Course-specific information</p>
+                <p><i class="fa-solid fa-check-circle"></i> Campus facility information</p>
+            </div>
+        </div>
+
+        <div class="about-image"></div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+        <h2>ShoolInfo <span>AI.</span></h2>
+
+        <p>
+            A rule-based university information assistant prototype.
+        </p>
+
+        <p class="footer-note">
+            Demonstration data is fictional and must not be treated as
+            official university information.
+        </p>
+
+        <div class="copyright">
+            © 2026 ShoolInfo AI | Student Project
+        </div>
+    </footer>
+
+
+    <!-- CHAT POPUP -->
+
+    <div class="chat-window" id="chatWindow">
+
+        <div class="chat-header">
+
+            <div class="chat-brand">
+                <div class="chat-avatar">
+                    <i class="fa-solid fa-robot"></i>
+                </div>
+
+                <div>
+                    <h3 id="chatTitle">Campus Assistant</h3>
+                    <p><span class="online-dot"></span> Rule-Based Assistant</p>
+                </div>
+            </div>
+
+            <button class="close-chat" onclick="closeChat()">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+
+        </div>
+
+
+        <!-- BOT SWITCHER -->
+
+        <div class="bot-switcher">
+            <button class="bot-tab active" data-bot="campus"
+                    onclick="switchBot('campus')">
+                Campus
+            </button>
+
+            <button class="bot-tab" data-bot="courses"
+                    onclick="switchBot('courses')">
+                Courses
+            </button>
+
+            <button class="bot-tab" data-bot="faculty"
+                    onclick="switchBot('faculty')">
+                Faculty
+            </button>
+        </div>
+
+
+        <!-- CHAT BODY -->
+
+        <div class="chat-messages" id="chatMessages">
+
+            <div class="bot-message message">
+                Hello! Welcome to ShoolInfo AI.
+                How can I help you today?
+            </div>
+
+        </div>
+
+
+        <!-- SUGGESTIONS -->
+
+        <div class="chat-suggestions" id="chatSuggestions"></div>
+
+
+        <!-- INPUT -->
+
+        <div class="chat-input-area">
+
+            <input type="text"
+                   id="userInput"
+                   placeholder="Type your question..."
+                   autocomplete="off">
+
+            <button id="sendButton" onclick="sendMessage()">
+                <i class="fa-solid fa-paper-plane"></i>
+            </button>
+
+        </div>
+
+        <div class="chat-disclaimer">
+            Demo information only
+        </div>
+
+    </div>
+
+
+    <!-- FLOATING CHAT BUTTON -->
+
+    <button class="floating-chat" onclick="toggleChat()">
+        <i class="fa-solid fa-comments"></i>
+    </button>
+
+
+    <script src="{{ url_for('static', filename='js/app.js') }}"></script>
+
+</body>
+</html>
